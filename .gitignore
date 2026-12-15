@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/distribution.yaml
+!/README.md
+!/SOUL.md
+!/skills/
+!/skills/dex/
+!/skills/dex/dex-*/
+!/skills/dex/dex-*/SKILL.md
