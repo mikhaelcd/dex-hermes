@@ -7,3 +7,9 @@
 !/skills/dex/
 !/skills/dex/dex-*/
 !/skills/dex/dex-*/SKILL.md
+!/plugins/
+!/plugins/persistent-mode/
+!/plugins/persistent-mode/__init__.py
+!/plugins/persistent-mode/plugin.yaml
+!/plugins/persistent-mode/desktop/
+!/plugins/persistent-mode/desktop/plugin.js
